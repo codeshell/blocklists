@@ -78,6 +78,7 @@
 ||attuproject.fandom.com/wiki^
 ||azumanga.fandom.com/wiki^
 ||azur-lane.fandom.com/wiki^
+||b3313.fandom.com/wiki^
 ||backpack-battles.fandom.com/wiki^
 ||backpack-hero.fandom.com/wiki^
 ||bakugan.fandom.com/wiki^
@@ -506,6 +507,7 @@
 ||lotr.fandom.com/wiki^
 ||lotr.neoseeker.com/wiki^
 ||love-bullet.fandom.com/wiki^
+||lovenikki.fandom.com/wiki^
 ||luigi-mansion.fandom.com/wiki^
 ||mabinogi.fandom.com/wiki^
 ||madoka.fandom.com/wiki^

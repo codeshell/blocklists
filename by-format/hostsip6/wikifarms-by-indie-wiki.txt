@@ -130,6 +130,8 @@
 ::1 www.azumanga.fandom.com
 ::1 azur-lane.fandom.com
 ::1 www.azur-lane.fandom.com
+::1 b3313.fandom.com
+::1 www.b3313.fandom.com
 ::1 backpack-battles.fandom.com
 ::1 www.backpack-battles.fandom.com
 ::1 backpack-hero.fandom.com
@@ -928,6 +930,8 @@
 ::1 www.lotr.neoseeker.com
 ::1 love-bullet.fandom.com
 ::1 www.love-bullet.fandom.com
+::1 lovenikki.fandom.com
+::1 www.lovenikki.fandom.com
 ::1 luigi-mansion.fandom.com
 ::1 www.luigi-mansion.fandom.com
 ::1 mabinogi.fandom.com

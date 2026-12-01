@@ -95,6 +95,7 @@ variants: wikifarms-by-indie-wiki, wikifarms-by-wiki-gg, wikifarms.all
 *://*.automobilista-2.fandom.com/*
 *://*.azumanga.fandom.com/wiki/*
 *://*.azur-lane.fandom.com/wiki/*
+*://*.b3313.fandom.com/wiki/*
 *://*.backpack-battles.fandom.com/*
 *://*.backpack-hero.fandom.com/*
 *://*.bakegg.fandom.com/*
@@ -694,6 +695,7 @@ variants: wikifarms-by-indie-wiki, wikifarms-by-wiki-gg, wikifarms.all
 *://*.lotr.neoseeker.com/wiki/*
 *://*.love-bullet.fandom.com/wiki/*
 *://*.lovebrush-chronicles.fandom.com/*
+*://*.lovenikki.fandom.com/wiki/*
 *://*.luigi-mansion.fandom.com/wiki/*
 *://*.lynked.fandom.com/*
 *://*.mabinogi.fandom.com/wiki/*

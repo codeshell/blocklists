@@ -176,6 +176,8 @@
 0.0.0.0 www.azumanga.fandom.com
 0.0.0.0 azur-lane.fandom.com
 0.0.0.0 www.azur-lane.fandom.com
+0.0.0.0 b3313.fandom.com
+0.0.0.0 www.b3313.fandom.com
 0.0.0.0 backpack-battles.fandom.com
 0.0.0.0 www.backpack-battles.fandom.com
 0.0.0.0 backpack-hero.fandom.com
@@ -1330,6 +1332,8 @@
 0.0.0.0 www.love-bullet.fandom.com
 0.0.0.0 lovebrush-chronicles.fandom.com
 0.0.0.0 www.lovebrush-chronicles.fandom.com
+0.0.0.0 lovenikki.fandom.com
+0.0.0.0 www.lovenikki.fandom.com
 0.0.0.0 luigi-mansion.fandom.com
 0.0.0.0 www.luigi-mansion.fandom.com
 0.0.0.0 lynked.fandom.com
