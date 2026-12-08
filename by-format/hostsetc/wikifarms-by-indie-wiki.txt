@@ -720,6 +720,7 @@
 "*://*.soulframe.fandom.com/*",
 "*://*.soulframe.wiki.fextralife.com/*",
 "*://*.southpark.fandom.com/*",
+"*://*.sovereign-tower.fandom.com/*",
 "*://*.space-pioneers.fandom.com/*",
 "*://*.space-station-14.fandom.com/*",
 "*://*.spaceengineers.fandom.com/*",

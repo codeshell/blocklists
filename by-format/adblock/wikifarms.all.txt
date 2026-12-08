@@ -1074,6 +1074,7 @@
 ||soulframe.fandom.com^
 ||soulframe.wiki.fextralife.com^
 ||southpark.fandom.com^
+||sovereign-tower.fandom.com/wiki^
 ||space-pioneers.fandom.com/wiki^
 ||space-station-14.fandom.com/wiki^
 ||spaceengineers.fandom.com^

@@ -1017,6 +1017,7 @@ address=/soul-knight-prequel.fandom.com/
 address=/soulframe.fandom.com/
 address=/soulframe.wiki.fextralife.com/
 address=/southpark.fandom.com/
+address=/sovereign-tower.fandom.com/
 address=/space-pioneers.fandom.com/
 address=/space-station-14.fandom.com/
 address=/spaceengineers.fandom.com/

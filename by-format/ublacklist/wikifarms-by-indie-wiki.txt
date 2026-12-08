@@ -807,6 +807,7 @@ variants: wikifarms-by-indie-wiki, wikifarms-by-wiki-gg, wikifarms.all
 *://*.southpark.fandom.com/de/wiki/*
 *://*.southpark.fandom.com/es/wiki/*
 *://*.southpark.fandom.com/wiki/*
+*://*.sovereign-tower.fandom.com/wiki/*
 *://*.space-pioneers.fandom.com/wiki/*
 *://*.space-station-14.fandom.com/wiki/*
 *://*.spaceengineers.fandom.com/wiki/*

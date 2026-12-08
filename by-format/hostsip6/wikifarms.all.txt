@@ -2036,6 +2036,8 @@
 ::1 www.soulframe.wiki.fextralife.com
 ::1 southpark.fandom.com
 ::1 www.southpark.fandom.com
+::1 sovereign-tower.fandom.com
+::1 www.sovereign-tower.fandom.com
 ::1 space-pioneers.fandom.com
 ::1 www.space-pioneers.fandom.com
 ::1 space-station-14.fandom.com

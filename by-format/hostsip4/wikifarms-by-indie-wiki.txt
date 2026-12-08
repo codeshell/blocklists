@@ -1442,6 +1442,8 @@
 0.0.0.0 www.soulframe.wiki.fextralife.com
 0.0.0.0 southpark.fandom.com
 0.0.0.0 www.southpark.fandom.com
+0.0.0.0 sovereign-tower.fandom.com
+0.0.0.0 www.sovereign-tower.fandom.com
 0.0.0.0 space-pioneers.fandom.com
 0.0.0.0 www.space-pioneers.fandom.com
 0.0.0.0 space-station-14.fandom.com
