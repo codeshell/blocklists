@@ -1277,6 +1277,7 @@
 "*://*.wowwiki.fandom.com/*",
 "*://*.wrdminecraft.fandom.com/*",
 "*://*.wurm.fandom.com/*",
+"*://*.wutheringwaves.fandom.com/*",
 "*://*.wvyernrpg.fandom.com/*",
 "*://*.wynncraft.fandom.com/*",
 "*://*.xenharmonic.fandom.com/*",

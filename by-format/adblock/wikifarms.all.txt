@@ -1358,6 +1358,7 @@
 ||wowwiki.fandom.com^
 ||wrdminecraft.fandom.com^
 ||wurm.fandom.com^
+||wutheringwaves.fandom.com/wiki^
 ||wvyernrpg.fandom.com/wiki^
 ||wynncraft.fandom.com^
 ||xenharmonic.fandom.com/wiki^

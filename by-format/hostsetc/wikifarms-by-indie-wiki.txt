@@ -902,6 +902,7 @@
 "*://*.wowpedia.fandom.com/*",
 "*://*.wowwiki-archive.fandom.com/*",
 "*://*.wrdminecraft.fandom.com/*",
+"*://*.wutheringwaves.fandom.com/*",
 "*://*.wvyernrpg.fandom.com/*",
 "*://*.wynncraft.fandom.com/*",
 "*://*.xenharmonic.fandom.com/*",

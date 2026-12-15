@@ -1277,6 +1277,7 @@ address=/wowwiki-archive.fandom.com/
 address=/wowwiki.fandom.com/
 address=/wrdminecraft.fandom.com/
 address=/wurm.fandom.com/
+address=/wutheringwaves.fandom.com/
 address=/wvyernrpg.fandom.com/
 address=/wynncraft.fandom.com/
 address=/xenharmonic.fandom.com/

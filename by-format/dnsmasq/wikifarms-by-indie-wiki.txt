@@ -902,6 +902,7 @@ address=/wow.neoseeker.com/
 address=/wowpedia.fandom.com/
 address=/wowwiki-archive.fandom.com/
 address=/wrdminecraft.fandom.com/
+address=/wutheringwaves.fandom.com/
 address=/wvyernrpg.fandom.com/
 address=/wynncraft.fandom.com/
 address=/xenharmonic.fandom.com/

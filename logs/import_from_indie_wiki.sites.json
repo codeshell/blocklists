@@ -1,6 +1,6 @@
 {
-  "sha": "0c9b52a2d7fadfd06af47d09b9a3d94b1d37559e",
-  "url": "https://api.github.com/repos/IndieWikiBuddy/indie-wiki-buddy-data/git/trees/0c9b52a2d7fadfd06af47d09b9a3d94b1d37559e",
+  "sha": "3c7446dfd1bf5e6573c02685583cdf377d109dfd",
+  "url": "https://api.github.com/repos/IndieWikiBuddy/indie-wiki-buddy-data/git/trees/3c7446dfd1bf5e6573c02685583cdf377d109dfd",
   "tree": [
     {
       "path": "sitesCA.json",
@@ -22,9 +22,9 @@
       "path": "sitesEN.json",
       "mode": "100644",
       "type": "blob",
-      "sha": "413cd71c4d86fbd7bbc911639382227e6b8feaa2",
-      "size": 513634,
-      "url": "https://api.github.com/repos/IndieWikiBuddy/indie-wiki-buddy-data/git/blobs/413cd71c4d86fbd7bbc911639382227e6b8feaa2"
+      "sha": "c001d6dab6e6952733115ac7fa816f7b17ef53da",
+      "size": 514330,
+      "url": "https://api.github.com/repos/IndieWikiBuddy/indie-wiki-buddy-data/git/blobs/c001d6dab6e6952733115ac7fa816f7b17ef53da"
     },
     {
       "path": "sitesES.json",

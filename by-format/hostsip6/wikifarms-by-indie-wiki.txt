@@ -1806,6 +1806,8 @@
 ::1 www.wowwiki-archive.fandom.com
 ::1 wrdminecraft.fandom.com
 ::1 www.wrdminecraft.fandom.com
+::1 wutheringwaves.fandom.com
+::1 www.wutheringwaves.fandom.com
 ::1 wvyernrpg.fandom.com
 ::1 www.wvyernrpg.fandom.com
 ::1 wynncraft.fandom.com

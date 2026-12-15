@@ -1024,6 +1024,7 @@ variants: wikifarms-by-indie-wiki, wikifarms-by-wiki-gg, wikifarms.all
 *://*.wowpedia.fandom.com/wiki/*
 *://*.wowwiki-archive.fandom.com/wiki/*
 *://*.wrdminecraft.fandom.com/wiki/*
+*://*.wutheringwaves.fandom.com/wiki/*
 *://*.wvyernrpg.fandom.com/wiki/*
 *://*.wynncraft.fandom.com/wiki/*
 *://*.xenharmonic.fandom.com/wiki/*
