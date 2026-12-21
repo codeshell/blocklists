@@ -204,6 +204,8 @@
 0.0.0.0 www.boardgame-online.fandom.com
 0.0.0.0 bookoftravels.fandom.com
 0.0.0.0 www.bookoftravels.fandom.com
+0.0.0.0 bopathoftheteallotus.fandom.com
+0.0.0.0 www.bopathoftheteallotus.fandom.com
 0.0.0.0 boxboy.fandom.com
 0.0.0.0 www.boxboy.fandom.com
 0.0.0.0 braingirl.fandom.com
@@ -232,6 +234,8 @@
 0.0.0.0 www.camerapedia.fandom.com
 0.0.0.0 capoeirista.fandom.com
 0.0.0.0 www.capoeirista.fandom.com
+0.0.0.0 carrion-game.fandom.com
+0.0.0.0 www.carrion-game.fandom.com
 0.0.0.0 carrion.fandom.com
 0.0.0.0 www.carrion.fandom.com
 0.0.0.0 caseoh.fandom.com
@@ -348,6 +352,8 @@
 0.0.0.0 www.darkestdungeon.fandom.com
 0.0.0.0 darkestdungeon2.wiki.fextralife.com
 0.0.0.0 www.darkestdungeon2.wiki.fextralife.com
+0.0.0.0 darkesthours.fandom.com
+0.0.0.0 www.darkesthours.fandom.com
 0.0.0.0 dashbored.fandom.com
 0.0.0.0 www.dashbored.fandom.com
 0.0.0.0 date-everything.fandom.com

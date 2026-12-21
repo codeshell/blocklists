@@ -332,6 +332,8 @@
 0.0.0.0 www.cardsandcastles.fandom.com
 0.0.0.0 carlyraejepsen.fandom.com
 0.0.0.0 www.carlyraejepsen.fandom.com
+0.0.0.0 carrion-game.fandom.com
+0.0.0.0 www.carrion-game.fandom.com
 0.0.0.0 carrion.fandom.com
 0.0.0.0 www.carrion.fandom.com
 0.0.0.0 caseoh.fandom.com
@@ -500,6 +502,8 @@
 0.0.0.0 www.darkestdungeon.fandom.com
 0.0.0.0 darkestdungeon2.wiki.fextralife.com
 0.0.0.0 www.darkestdungeon2.wiki.fextralife.com
+0.0.0.0 darkesthours.fandom.com
+0.0.0.0 www.darkesthours.fandom.com
 0.0.0.0 dashbored.fandom.com
 0.0.0.0 www.dashbored.fandom.com
 0.0.0.0 date-everything.fandom.com

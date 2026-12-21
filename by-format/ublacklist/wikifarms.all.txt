@@ -173,6 +173,7 @@ variants: wikifarms-by-indie-wiki, wikifarms-by-wiki-gg, wikifarms.all
 *://*.captainforever.fandom.com/*
 *://*.cardsandcastles.fandom.com/*
 *://*.carlyraejepsen.fandom.com/*
+*://*.carrion-game.fandom.com/wiki/*
 *://*.carrion.fandom.com/*
 *://*.caseoh.fandom.com/wiki/*
 *://*.castle-doombad.fandom.com/*
@@ -259,6 +260,7 @@ variants: wikifarms-by-indie-wiki, wikifarms-by-wiki-gg, wikifarms.all
 *://*.darkdeity.fandom.com/*
 *://*.darkestdungeon.fandom.com/*
 *://*.darkestdungeon2.wiki.fextralife.com/*
+*://*.darkesthours.fandom.com/wiki/*
 *://*.dashbored.fandom.com/wiki/*
 *://*.date-everything.fandom.com/*
 *://*.day-r.fandom.com/*

@@ -649,3 +649,16 @@
     }
   ]
 },
+{
+  "date": "2026-12-21T20:14:29+00:00",
+  "changes": 1,
+  "removed": [],
+  "added": [],
+  "updated": [
+    {
+      "path": "sitesEN.json",
+      "sha": "35d99dd498351e1f6cdfd6ecb413ad9e079ae0cc",
+      "size": 516025
+    }
+  ]
+},

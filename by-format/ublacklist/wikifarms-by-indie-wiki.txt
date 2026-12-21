@@ -122,6 +122,7 @@ variants: wikifarms-by-indie-wiki, wikifarms-by-wiki-gg, wikifarms.all
 *://*.bluearchive.fandom.com/wiki/*
 *://*.boardgame-online.fandom.com/wiki/*
 *://*.bookoftravels.fandom.com/wiki/*
+*://*.bopathoftheteallotus.fandom.com/wiki/*
 *://*.boxboy.fandom.com/wiki/*
 *://*.braingirl.fandom.com/wiki/*
 *://*.brawlhalla.fandom.com/wiki/*
@@ -137,6 +138,7 @@ variants: wikifarms-by-indie-wiki, wikifarms-by-wiki-gg, wikifarms.all
 *://*.calamitymod.fandom.com/wiki/*
 *://*.camerapedia.fandom.com/wiki/*
 *://*.capoeirista.fandom.com/wiki/*
+*://*.carrion-game.fandom.com/wiki/*
 *://*.carrion.fandom.com/wiki/*
 *://*.caseoh.fandom.com/wiki/*
 *://*.catacomb.fandom.com/wiki/*
@@ -198,6 +200,7 @@ variants: wikifarms-by-indie-wiki, wikifarms-by-wiki-gg, wikifarms.all
 *://*.darkage-bizarre.fandom.com/wiki/*
 *://*.darkestdungeon.fandom.com/wiki/*
 *://*.darkestdungeon2.wiki.fextralife.com/*
+*://*.darkesthours.fandom.com/wiki/*
 *://*.dashbored.fandom.com/wiki/*
 *://*.date-everything.fandom.com/wiki/*
 *://*.dayz.fandom.com/wiki/*
