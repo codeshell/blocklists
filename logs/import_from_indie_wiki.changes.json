@@ -662,3 +662,21 @@
     }
   ]
 },
+{
+  "date": "2026-12-24T17:44:57+00:00",
+  "changes": 2,
+  "removed": [],
+  "added": [],
+  "updated": [
+    {
+      "path": "sitesEN.json",
+      "sha": "cfdea8342484dd06f0c01267f2d83324e6c602b8",
+      "size": 516690
+    },
+    {
+      "path": "sitesFR.json",
+      "sha": "ef00f840126115feed0dedd73e4fa255f5c18d33",
+      "size": 23845
+    }
+  ]
+},

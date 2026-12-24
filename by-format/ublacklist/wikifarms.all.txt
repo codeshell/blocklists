@@ -483,6 +483,7 @@ variants: wikifarms-by-indie-wiki, wikifarms-by-wiki-gg, wikifarms.all
 *://*.gimkit.fandom.com/wiki/*
 *://*.girls-frontline.fandom.com/wiki/*
 *://*.girls-last-tour.fandom.com/wiki/*
+*://*.globulation-2.fandom.com/wiki/*
 *://*.gloomwood.fandom.com/wiki/*
 *://*.gm-ce.fandom.com/*
 *://*.gnorp-apologue.fandom.com/*
@@ -730,7 +731,6 @@ variants: wikifarms-by-indie-wiki, wikifarms-by-wiki-gg, wikifarms.all
 *://*.mechat.fandom.com/*
 *://*.medabots.fandom.com/wiki/*
 *://*.meettheresidents.fandom.com/wiki/*
-*://*.megabonk.fandom.com/wiki/*
 *://*.megaman.fandom.com/*
 *://*.megamitensei.fandom.com/wiki/*
 *://*.megamitensei.neoseeker.com/wiki/*
@@ -862,6 +862,7 @@ variants: wikifarms-by-indie-wiki, wikifarms-by-wiki-gg, wikifarms.all
 *://*.outotsuyume.fandom.com/wiki/*
 *://*.outward.fandom.com/*
 *://*.overwatch.fandom.com/wiki/*
+*://*.owot.fandom.com/wiki/*
 *://*.oxygennotincluded.fandom.com/*
 *://*.p-infinity.fandom.com/wiki/*
 *://*.pacific-drive.fandom.com/wiki/*

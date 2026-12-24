@@ -662,6 +662,8 @@
 ::1 www.girls-frontline.fandom.com
 ::1 girls-last-tour.fandom.com
 ::1 www.girls-last-tour.fandom.com
+::1 globulation-2.fandom.com
+::1 www.globulation-2.fandom.com
 ::1 gloomwood.fandom.com
 ::1 www.gloomwood.fandom.com
 ::1 gnorp-apologue.fandom.com
@@ -984,8 +986,6 @@
 ::1 www.medabots.fandom.com
 ::1 meettheresidents.fandom.com
 ::1 www.meettheresidents.fandom.com
-::1 megabonk.fandom.com
-::1 www.megabonk.fandom.com
 ::1 megamitensei.fandom.com
 ::1 www.megamitensei.fandom.com
 ::1 megamitensei.neoseeker.com
@@ -1154,6 +1154,8 @@
 ::1 www.outward.fandom.com
 ::1 overwatch.fandom.com
 ::1 www.overwatch.fandom.com
+::1 owot.fandom.com
+::1 www.owot.fandom.com
 ::1 oxygennotincluded.fandom.com
 ::1 www.oxygennotincluded.fandom.com
 ::1 p-infinity.fandom.com
